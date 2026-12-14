@@ -174,7 +174,7 @@ function setPip(on){document.body.classList.toggle('pip',on);$('restore').hidden
 v.addEventListener('enterpictureinpicture',()=>setPip(true));
 v.addEventListener('leavepictureinpicture',()=>setPip(false));
 $('restore').onclick=()=>document.exitPictureInPicture();
-// next / previous buttons inside the floating window
+// next / previous buttons inside the floating window 
 navigator.mediaSession.setActionHandler('nexttrack',()=>$('next').click());
 navigator.mediaSession.setActionHandler('previoustrack',()=>$('prev').click());
 </script>
